@@ -18,11 +18,11 @@
 
 ### 1.2 배경
 
-![헬시플레저](https://github.com/beyond-sw-camp/be06-1st-404x-GreenPlate/assets/162585218/608a3849-66ef-4cba-b7aa-ccbbfe1ab776)
 지난해 유통가를 강타한 ‘헬시레저(Healthy Pleasure)’ 소비문화가 올해도 화두로 떠오르고 있다. 제로 칼로리 음료를 비롯해 닭가슴살 가정간편식(HMR), 건면 등 건강 관리에 도움을 주는 식품들이 다양해지면서 헬시 플레저 열풍도 지속되는 양상이다.
 
 
 ![image_readtop_2022_636722_16582193915112577](https://github.com/beyond-sw-camp/be06-1st-404x-GreenPlate/assets/162585218/eb36b264-0b26-44ac-aecc-5ace80741c9b)
+
 건강에 관심이 많아지고, 집에서 요리를 해먹는 홈쿡 수요가 증가하여 레시피를 찾아보거나 레시피에 맞춰 요리를 따라하는 인구가 많아졌다. 하지만 레시피를 제공하고 동시에 식재료까지 바로 구매로 연결시키는 서비스를 제공하는 사이트는 거의 없었다. 건강한 삶을 위한 나만의 식재료 추천 서비스를 제공하려 한다.
 
 
@@ -35,9 +35,6 @@ https://www.mk.co.kr/news/business/10392624
 
 [*](https://cjnews.cj.net/%ED%97%AC%EC%8B%9C%ED%94%8C%EB%A0%88%EC%A0%80%EC%97%90-%ED%91%B9-%EB%B9%A0%EC%A7%84-mz-cj%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%ED%99%88%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D-%EC%9A%A9/)[https://cjnews.cj.net/헬시플레저에-푹-빠진-mz-cj올리브영-홈트레이닝-용/*](https://cjnews.cj.net/%ED%97%AC%EC%8B%9C%ED%94%8C%EB%A0%88%EC%A0%80%EC%97%90-%ED%91%B9-%EB%B9%A0%EC%A7%84-mz-cj%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%ED%99%88%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D-%EC%9A%A9/*) 
 
-집에서 직접 요리해서 먹는 홈쿡 수요 증가에 간편 식재료 관심↑ 
-
-https://www.kfmn.co.kr/news/articleView.html?idxno=30011
 
 
 
