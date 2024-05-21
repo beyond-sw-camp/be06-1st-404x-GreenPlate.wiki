@@ -14,6 +14,8 @@
 
 
 
+
+
 ### 1.2 배경
 
 ![헬시플레저](https://github.com/beyond-sw-camp/be06-1st-404x-GreenPlate/assets/162585218/608a3849-66ef-4cba-b7aa-ccbbfe1ab776)
@@ -26,13 +28,18 @@
 
 ✏참고기사
 "내 건강이 제일 중요하니까"…매출 3000% 넘게 늘어난 이것 
+
 https://www.mk.co.kr/news/business/10392624 
 
 ‘헬시플레저’에 푹 빠진 MZ… CJ올리브영, 홈트레이닝 용품·건강 간식 매출 ‘쑥’ 
+
 [*](https://cjnews.cj.net/%ED%97%AC%EC%8B%9C%ED%94%8C%EB%A0%88%EC%A0%80%EC%97%90-%ED%91%B9-%EB%B9%A0%EC%A7%84-mz-cj%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%ED%99%88%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D-%EC%9A%A9/)[https://cjnews.cj.net/헬시플레저에-푹-빠진-mz-cj올리브영-홈트레이닝-용/*](https://cjnews.cj.net/%ED%97%AC%EC%8B%9C%ED%94%8C%EB%A0%88%EC%A0%80%EC%97%90-%ED%91%B9-%EB%B9%A0%EC%A7%84-mz-cj%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%ED%99%88%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D-%EC%9A%A9/*) 
 
 집에서 직접 요리해서 먹는 홈쿡 수요 증가에 간편 식재료 관심↑ 
+
 https://www.kfmn.co.kr/news/articleView.html?idxno=30011
+
+
 
 
 
@@ -42,6 +49,8 @@ https://www.kfmn.co.kr/news/articleView.html?idxno=30011
 +MasterDB에 문제가 발생할 경우, SlaveDB를 이용하여 MasterDB를 복구함
 +이때, 에러에 자동으로 대응할 수 있도록 Web Application 서버와 DB 서버 중간에 KeepAlived를 사용함
 +핫 사이트로 구성한 이유: 복구 속도의 이점보다 서버의 부하를 줄이는 것이 더 이득이라고 생각
+
+
 
 
 
